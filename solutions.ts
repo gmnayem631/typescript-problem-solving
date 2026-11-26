@@ -23,7 +23,7 @@ const formatCoordinate = (
     locationName: string,
   ],
 ): string => {
-  return `"Location: ${coordinate[2]} (${coordinate[0]}, ${coordinate[1]})"`;
+  return `Location: ${coordinate[2]} (${coordinate[0]}, ${coordinate[1]})`;
 };
 
 const concatenateArrays = <T>(...arrays: T[][]): T[] => {
@@ -54,7 +54,7 @@ class Employee {
   ) {}
 
   getDetails() {
-    return `"Employee: ${this.name}, Base Salary: ${this.baseSalary}"`;
+    return `Employee: ${this.name}, Base Salary: ${this.baseSalary}`;
   }
 }
 
@@ -68,7 +68,7 @@ class Manager extends Employee {
   }
 
   getRoleInfo() {
-    return `"Manager of ${this.department}: ${this.name}"`;
+    return `Manager of ${this.department}: ${this.name}`;
   }
 }
 
